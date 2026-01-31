@@ -1,0 +1,5 @@
+esp/
+qemu/
+/esp/
+/qemu/
+*.o
